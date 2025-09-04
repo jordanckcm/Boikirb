@@ -1,0 +1,27 @@
+* {
+    color: white;
+    font-family: "Pixelify Sans";
+}
+
+body {
+    margin: 0;
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    background: black;
+    align-items: center;
+    justify-content: center;
+}
+
+.kirby {
+    position: fixed;
+    background-image: url(kirby.gif);
+    background-position: center;
+    background-size: cover;
+    width: 150px;
+    height: 150px;
+}
+
+.bruh {
+    margin-top: 170px;
+}
